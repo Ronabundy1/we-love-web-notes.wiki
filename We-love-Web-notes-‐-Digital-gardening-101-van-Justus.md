@@ -1,78 +1,66 @@
-**Aantekeningen:**
-geschiedenis van het web:
-hoe het voor hem begon 
-3390 workstation gekregen 
-het begon eerst met een prompt als basis omgeving
-Alles mag mogelijk vroeger zelf code kopiëren zonder vervolgens in vergelijking met nu 
-commodore 64 /1990\
-ms dot editor eerste dit interface
-13k4 modem eigen bbs 
-website van die tijd ( prive projecten)
-1998 hoge informatica/ bijbaan htmler
-op mars van platformen ouden website vervangen door nieuwe platformen doonetwerp tiktok, twitter, facebook etc
-op mars van framesworks voor het maken website doormiddel van tools, bootstaps, alles ziet er niet orgineel eruit, diversiteiti in een beetje vee
+## aantekeningen
 
-digital gardening
-authentieke manier van publiceren van het heb, in vrije vomrm werk in uitvoering,
-term hypertext gardens
-opruimen van je digitale omgeving, opruimen
-vraag hoe maak je je digitale plantje mooier
+- **Hoe het begon**:
+  - Ontvangen van een 3390 computer.
+  - Eerste ervaring met een eenvoudige prompt.
+  - Vroeger kon je code kopiëren zonder veel vergelijking.
+  - Gebruik van MS-DOS Editor als eerste interface.
+  - Eigen BBS gemaakt met een 13k4 modem.
+  - Eenvoudige websites gemaakt voor privéprojecten.
+  - In 1998 begonnen met HTML door een bijbaan.
 
-2015 garden en een stream 
-garden is uniek iedere keer web als tuin doorloopt ontdekt je nieuwe paden voor nieuwe dingen te ontwikkelen
-vraag wat er eerst was de boom of the bridge
-history waarin dingen zijn gegroeit zelfde als web
+- **Ontwikkeling van het web**:
+  - Oude platforms vervangen door nieuwe zoals TikTok, Twitter, Facebook, etc.
+  - Tools zoals Bootstraps gebruikt voor websites, waardoor ze minder origineel lijken.
+  - Veel verschillende websites.
 
-Stream, present us with a time order flow
+## Digital Gardening
 
-het web voelt anders
-de overgang naar stream verloopt heel geleidingelijk 2018 aantal mensen de ervaring zoeken het moment dat iets veranderd is
+- **Eigen manier van publiceren**:
+  - Digitale omgeving organiseren.
+  - Opruimen van digitale ruimte.
 
-Wat de stream met mensen
-stream wordt gevuld met statments van mensen die algoritsche gesorteerd weer teruggevoerd aan mensen
+- **Verbeteren van je digitale ruimte**:
+  - Continu groeien en verbeteren.
 
-verslavend blijft uren scrollen
-afgestemde web 
-hebben ze het beste met je voor
+## Stream
 
-begin met tuinieren 6 patronen om de 6 patronen te ontwaepen en jouw eigen plek te cultiveren
+- **Verandering van webervaring**:
+  - Geleidelijke overgang naar een 'stream'.
+  - Content gesorteerd door algoritmen.
+  - Verslavend aspect van eindeloos scrollen.
 
-6 topografie boven tijdlijnen
-bi directionele link
+## Tuinieren
 
-continu groei
-je aandachten en inzichten veranderen elke keer en zijn doorlopend, een tuis in nooit af
+- **Organisatie boven tijdlijnen**:
+  - Links naar verschillende onderwerpen.
 
-imperfectie en publiek leren
-digitale tuinen zijn inperfect ontworpen
-het is nog een ontwikkelen laten zien , nog in progress, voelt raar 
+- **Constante groei**:
+  - Aandacht en inzichten veranderen voortdurend.
 
-speels, persoonlijk expersimenteel
-uniek rond jouw ideeen en speelplaats in vergelijking met sjablonen
+- **Leren van fouten**:
+  - jouw digitale tuin is altijd in ontwikkeling.
 
-samengaang van diversiteit alles kan
+- **Persoonlijk en experimenteel**:
+  - Uniek en gebaseerd op persoonlijke ideeën.
 
-onafhangelijk eigenaar, in je eigen omgeving niet in een server bijvoorbeeld facebook
-wat ze kunnen jou data meenenem
+- ** alle jouw ideeen zijn niet fout/ welkom**:
 
+- **Onafhankelijkheid**:
+  - Controle over je eigen data.
 
+## Indieweb
 
-tuinieren
+- **Vindbaarheid**:
+  - Gebruik API's om gevonden te worden.
+  - niet overal dezelfde content/layout in vergelijking met templates.
 
-indieweb
-hoe wordt je gevonden? api aanspreken
-create one publish everywhere
-how? ney als cylic
-eigen domein naam
-maak site en zet het online
-hosting domeins
-raspberry pie/ selfhosted in je meterkast, cursur watch ig, gossip.web , taper
+- **Hoe?**:
+  - Eigen domeinnaam gebruiken.
+  - Zelf een website maken.
+  - Hosting en domeinen beheren.
+  - Bijvoorbeeld Raspberry Pi gebruiken voor hosting.
 
-os na gemaate websties
-
-Verslag:
-
-Reflectie:
 
 # Reflectieverslag
 
